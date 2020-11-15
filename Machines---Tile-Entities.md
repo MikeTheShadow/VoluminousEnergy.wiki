@@ -8,7 +8,7 @@ The Primitive Blast Furnace is an early way to obtain more efficient fuels than 
 5x Iron Ingot + 1x Furnace (Vanilla) = 1x Primitive Blast Furnace
 
 # Primitive Stirling Generator
-The Primitive Stirling Generator is an early energy generation source. Since it's primitive, it doesn't have mechanisms to prevent the over-burning of fuel that later energy generation systems have. As a Stirling Generator, it takes solid, coal-like fuels to generate energy.
+The Primitive Stirling Generator is an early energy generation source. Since it's primitive, it doesn't have mechanisms to prevent the over-burning of fuel that later energy generation systems have. As a Stirling Generator, it takes solid, coal-like fuels to generate energy. It Generates 40 FE/t by default.
 ## Crafting
 ![Primitive Stirling Generator](https://i.imgur.com/pzgZ4Ty.png)<br>
 6x Iron Ingots + 2x Iron Gear + 1x Furnace = 1x Primitive Stirling Generator
@@ -31,7 +31,59 @@ The Electrolyzer is an important machine that breaks down raw resources into com
 The Compressor is used to compress ingots into plates.
 
 ## Crafting
-https://i.imgur.com/gF01v0m.png
+![Compressor Recipe](https://i.imgur.com/gF01v0m.png)<br>
+
+# Centrifugal Agitator
+The Centrifugal Agitator uses centrifugal forces to "unmix" a fluid. This takes in one fluid and outputs two fluids. For example, Compressed Air in the Centrifugal Agitator will be split into Oxygen and Nitrogen.
+
+## Crafting
+![Centrifugal Agitator Recipe](https://i.imgur.com/fyxMAvk.png)<br>
+
+3x Aluminum Ingots + 2x Aluminum Gears + 1x Carbon Gear + 2x Microchip + 1x Carbon Shielded Aluminum Machine Frame = 1x Centrifugal Agitator
+
+# Stirling Generator
+The Stirling Generator is a non-primitive energy source using solid fuels. The Stirling Generator has circuitry to prevent the over-burning of fuel, and is more efficient than the Primitive Stirling Generator, generating 128 FE/t by default, with different solids having different burn times.
+
+## Crafting
+![Stirling Generator Recipe](https://i.imgur.com/e5BeU8C.png)<br>
+
+# Combustion Generator
+The Combustion Generator generates energy based on a liquid Oxidizer and a liquid Fuel.
+
+## Crafting
+![Stirling Generator Recipe](https://i.imgur.com/Je32Q92.png)<br>
+2x Aluminum Gears + 1x Microchip + 2x Glass Pane + 2x Carbon Gears + 1x Carbon Shielded Aluminum Machine Frame + 1x Primitive Stirling Generator = 1x Combustion Generator
 
 
+# Aqueoulizer
+The Aqueoulizer is a machine that takes in a solid—typically a dust—and aqueoulizes it into a fluid to create an aqueous solution.
 
+## Crafting
+![Aqueoulizer Recipe](https://i.imgur.com/5VNanBR.png)<br>
+
+# Air Compressor
+The Air Compressor is a machine that uses energy to compress air. Compressed Air is a basic oxidizer, and can be used to create Oxygen via the Centrifugal Agitator.
+
+## Crafting
+![Air Compressor Recipe](https://i.imgur.com/anLOURo.png)<br>
+
+
+# Distillation Unit
+The Distillation Unit is a multiblock machine that refines Petroleum Products. It is a key machine if the player chooses to take advantage of Oil for energy, beyond Crude Oil.
+
+## Crafting
+![Distillation Unit Recipe](https://i.imgur.com/pJsb0n6.png)<br>
+
+## Multiblock Structure
+![Multiblock Structure](https://i.imgur.com/CF2DKu6.png)<br>
+3x3x3 solid structure of Aluminum Machine Casings
+
+# Pump
+The Pump pumps fluid of one type. The fluid type is determined by fluid that is DIRECTLY BELOW the Pump when it is placed. It covers a radius that is large enough to completely drain an Oil Geyser (assuming the fluid is extracted from the Pump, as the Pump can only hold 4 Buckets of fluid before operation suspends). The Pump needs to have stored energy to run, but energy is only consumed when it hits a block with the correct fluid and collects it.
+
+# Gas Furnace
+This is a furnace that operates off of Liquid fuels.
+
+# Electric Furnace
+This is a furnace that operates off of energy.
+https://i.imgur.com/anLOURo.png
