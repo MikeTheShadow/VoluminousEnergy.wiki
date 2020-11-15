@@ -86,4 +86,3 @@ This is a furnace that operates off of Liquid fuels.
 
 # Electric Furnace
 This is a furnace that operates off of energy.
-https://i.imgur.com/anLOURo.png
