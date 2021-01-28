@@ -3,6 +3,14 @@ Voluminous Energy provides various sources of fuels, both solid and liquid, that
 # Solid Fuels
 Solid fuels are the most primitive and are based on vanilla mechanics. Voluminous Energy adds two solid fuels, Coal Coke and Petcoke.
 
+| Fuel       |Burn time (ticks) | Obtain method |
+|------------|:----------------|:---------------------------------------------|
+| Coal       | 1,600 | Coal Ore |
+| Charcoal   | 1,600 | Smelting logs |
+| Coal Block | 16,000 | Coal Ore |
+| Coal Coke  | 3,200 | Blasting Coal in the Primitive Blast Furnace |
+| Petcoke    | 4,000 | Distillation of Crude Oil and Naphtha |
+
 ## Coal Coke
 Coal Coke is obtained via blasting Coal in the Primitive Blast Furnace. Coal Coke is an effective solid fuel with double the efficiency of traditional Coal. In furnaces and Stirling Generators, it typically lasts 1,600 ticks.
 
@@ -11,6 +19,18 @@ Petcoke is generated as a byproduct when distilling petroleum products in the Di
 
 # Liquid Fuels
 Liquid fuels, in comparison to solid fuels, are more complex to obtain, process, and consume. Voluminous Energy adds 9 usable liquid fuels.
+
+| Fuel       | Volumetric Energy (FE) | Compressed Air (FE/t) | Oxygen (FE/t) | Dinitrogen Tetroxide (FE/t)
+|------------|:-|:-|:-|:-
+| Crude Oil | 25,600 | 16 | 32 | 64
+| Naptha   | 51,200 | 32 | 64 | 128
+| Gasoline | 204,800 | 128 | 256 | 512
+| Diesel  | 256,000 | 160 | 320 | 640
+| Biofuel | 115,200 | 72 | 144 | 288
+| Light Fuels | 102,400 | 64 | 128 | 256
+| Liquified Coal | 102,400 | 64 | 128 | 256
+| Liquified Coke | 204,800 | 128 | 256 | 512
+| Nitroglycerin | 374,400 | 234 | 468 | 936
 
 ## Crude Oil
 Crude oil is one of the most basic and easiest to obtain liquid fuels added by Voluminous Energy. Crude oil can be found throughout the world either in Oil Geysers or in Oil Lakes.
