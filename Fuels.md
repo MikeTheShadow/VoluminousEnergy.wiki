@@ -7,12 +7,12 @@ Solid fuels are the most primitive and are based on vanilla mechanics. Voluminou
 |------------|:----------------|:---------------------------------------------|
 | Coal       | 1,600 | Coal Ore |
 | Charcoal   | 1,600 | Smelting logs |
-| Coal Block | 16,000 | Coal Ore |
+| Coal Block | 16,000 | 9x Coal crafted in the crafting table |
 | Coal Coke  | 3,200 | Blasting Coal in the Primitive Blast Furnace |
 | Petcoke    | 4,000 | Distillation of Crude Oil and Naphtha |
 
 ## Coal Coke
-Coal Coke is obtained via blasting Coal in the Primitive Blast Furnace. Coal Coke is an effective solid fuel with double the efficiency of traditional Coal. In furnaces and Stirling Generators, it typically lasts 1,600 ticks.
+Coal Coke is obtained via blasting Coal in the Primitive Blast Furnace. Coal Coke is an effective solid fuel with double the efficiency of traditional Coal. In furnaces and Stirling Generators, it typically lasts 3,200 ticks.
 
 ## Petcoke
 Petcoke is generated as a byproduct when distilling petroleum products in the Distillation Unit. Petcoke, like Coal Coke and Coal, is a carbon-rich solid fuel. In furnaces and Stirling Generators, it typically lasts 4,000 ticks.
