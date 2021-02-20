@@ -23,7 +23,7 @@ Liquid fuels, in comparison to solid fuels, are more complex to obtain, process,
 | Fuel       | Volumetric Energy (FE) | Compressed Air (FE/t) | Oxygen (FE/t) | Dinitrogen Tetroxide (FE/t)
 |------------|:-|:-|:-|:-
 | Crude Oil | 25,600 | 16 | 32 | 64
-| Naptha   | 51,200 | 32 | 64 | 128
+| Naphtha   | 51,200 | 32 | 64 | 128
 | Gasoline | 204,800 | 128 | 256 | 512
 | Diesel  | 256,000 | 160 | 320 | 640
 | Biofuel | 115,200 | 72 | 144 | 288
