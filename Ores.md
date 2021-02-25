@@ -1,5 +1,15 @@
 Voluminous Energy adds a few ores into the game. Most of these ores have important uses that are necessary as you progress through Voluminous Energy.
 
+# Overview
+| Ore       | Weight | Bottom Offset | Height Offset | Maximum Height | Cluster Size | Harvest Level | Light Level | Tool    | Biome attributes | Spawns in |
+|-----------|:-------|:--------------|:--------------|:---------------|:-------------|:--------------|:------------|:--------|:----------|:---|
+| Saltpeter | 4      | 55            | 0             | 256            | 33           | 1             | 0           | Shovel  | Desert, Badlands, Eroded Badlands | Sand, Red Sand |
+| Bauxite   | 16     | 10            | 0             | 60             | 8            | 1             | 0           | Pickaxe | Not Nether or End | Stone |
+| Cinnabar  | 9      | 1             | 0             | 256            | 6            | 2             | 0           | Pickaxe | Not Nether or End | Stone |
+| Rutile    | 3      | 1             | 0             | 16             | 4            | 3             | 0           | Pickaxe | Not Nether or End | Stone |
+| Galena    | 3      | 12            | 0             | 32             | 6            | 2             | 4           | Pickaxe | Not Nether or End | Stone |
+
+
 # Bauxite Ore
 Bauxite Ore is an important ore in Voluminous Energy. It is the chief ore of Aluminum. As a chief ore, Bauxite needs to be processed using the Electrolyzer to break Bauxite into its elemental components. Bauxite may also contain trace amounts of Rutile or even pure Titanium.
 
