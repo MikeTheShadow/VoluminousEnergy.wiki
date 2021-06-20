@@ -21,7 +21,7 @@ The Crusher is an early machine that can be used for ore doubling or grinding do
 3x Flint + 2x Stone Gears + 1x Iron Gear + 2x Iron Ingot + 1x Iron Block = 1x Crusher
 
 # Electrolyzer
-The Electrolyzer is an important machine that breaks down raw resources into components using energy. This is useful for the production of Aluminum and Titanium, as there is no way in Voluminous Energy to obtain these two resources directly without an Electrolyzer.
+The Electrolyzer is an important machine that breaks down raw resources (typically chief ores and chief compounds) into its elemental components using energy. This is useful for the production of Aluminum and Titanium, as there is no way in Voluminous Energy to obtain these two resources directly without an Electrolyzer. 
 
 ## Crafting
 ![Electrolyzer Recipe](https://i.imgur.com/uSUpnD5.png)<br>
@@ -56,13 +56,13 @@ The Combustion Generator generates energy based on a liquid Oxidizer and a liqui
 
 
 # Aqueoulizer
-The Aqueoulizer is a machine that takes in a solid—typically a dust—and aqueoulizes it into a fluid to create an aqueous solution.
+The Aqueoulizer is a machine that takes in a solid—typically dust—and aqueoulizes (dissolves) the dust into a fluid (a solvent, typically water) to create an aqueous solution.
 
 ## Crafting
 ![Aqueoulizer Recipe](https://i.imgur.com/5VNanBR.png)<br>
 
 # Air Compressor
-The Air Compressor is a machine that uses energy to compress air. Compressed Air is a basic oxidizer, and can be used to create Oxygen via the Centrifugal Agitator.
+The Air Compressor is a machine that uses energy to compress air. Compressed Air is a basic oxidizer, and can be used to create Oxygen via the Centrifugal Agitator. The Air Compressor works best when adjacent sides are free and exposed to air. The more sides that are covered with blocks, the slower the Air Compressor will be at generating compressed air.
 
 ## Crafting
 ![Air Compressor Recipe](https://i.imgur.com/anLOURo.png)<br>
@@ -82,7 +82,9 @@ The Distillation Unit is a multiblock machine that refines Petroleum Products. I
 The Pump pumps fluid of one type. The fluid type is determined by fluid that is DIRECTLY BELOW the Pump when it is placed. It covers a radius that is large enough to completely drain an Oil Geyser (assuming the fluid is extracted from the Pump, as the Pump can only hold 4 Buckets of fluid before operation suspends). The Pump needs to have stored energy to run, but energy is only consumed when it hits a block with the correct fluid and collects it.
 
 # Gas Furnace
-This is a furnace that operates off of Liquid fuels.
+The Gas Furnace is a furnace that runs off of combustible fluids. The fluids that it can combust are the same as what constitutes as fuel in the Combustion Generator. The Gas Furnace is technically more efficient per unit of liquid fuel when compared to the Electric Furnace since no efficiency losses are incurred from burning the fuel and converting heat energy to electricity (FE in Minecraft). This is similar to how in real life Gas Furnaces are technically more efficient than electric furnaces.
 
 # Electric Furnace
-This is a furnace that operates off of energy.
+The Electric Furnace is a furnace that runs off of FE energy. Although technically meant to be obtained later in the game than the Gas Furnace, it is technically less efficient than the Gas Furnace when comparing burning a liquid fuel in the Combustion Generator to generate FE vs burning the liquid fuel in the Gas Furnace. However, the Electric Furnace still has advantages. It doesn't require any complex piping (via 3rd party mods), and can run off of any energy source (not limited to liquid fuels), and can be hooked up to your main energy grid which may be considered simpler than having a separate fluid delivery network.
+
+Otherwise, compared to the Gas Furnace, the Electric Furnace is not faster and can process the same furnace and blasting recipes that the Gas Furnace can process.
