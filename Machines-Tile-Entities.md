@@ -102,4 +102,6 @@ The Implosion Compressor was added in the 0.2 update.
 # Blast Furnace
 The Blast Furnace is an industrialized and upscaled version of the primitive blast furnace. However, this time, the blast furnace is capable of maintaining high temperatures thanks to the fluid chamber intended for hot fluids (such as lava). The Blast Furnace can be primarily used for alloying metals that require significant heat.
 
+The Blast Furnace is a multiblock structure, that uses the same shape as the Distillation Unit, but uses Titanium Machine Casings instead of Aluminum ones to be able to withstand the heat of liquid heat sources.
+
 The Blast Furnace was added in the 0.2 update. In 0.2, all of the recipes for the blast furnace use the same temperature, as only one fluid heat source, Lava, is available in the game. 
