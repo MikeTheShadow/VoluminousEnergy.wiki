@@ -8,6 +8,7 @@ Voluminous Energy adds a few ores into the game. Most of these ores have importa
 | Cinnabar  | 9      | 1             | 0             | 256            | 6            | 2             | 0           | Pickaxe | Not Nether or End | Stone |
 | Rutile    | 3      | 1             | 0             | 16             | 4            | 3             | 0           | Pickaxe | Not Nether or End | Stone |
 | Galena    | 3      | 12            | 0             | 32             | 6            | 2             | 4           | Pickaxe | Not Nether or End | Stone |
+| Eighzo    | 1      | 0             | 0             | 36             | 4            | 5             | 0           | Pickaxe | End | End Stone |
 
 
 # Bauxite Ore
@@ -26,3 +27,6 @@ Rutile is a rare ore, it is the chief ore of Titanium. By default, it spawns bel
 
 # Saltpeter Ore
 Saltpeter Ore spawns in hot, dry, sandy areas such as Deserts. It spawns above Y55 and only spawns in the sand. It has a default cluster size of 33.
+
+# Eighzo
+Eighzo is a rare ore that spawns in the End. It spawns below Y36 and spawns in End Stone. It has a default cluster size of 4.
