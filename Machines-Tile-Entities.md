@@ -1,4 +1,4 @@
-Voluminous Energy adds 14 Tile Entities to the game for processing and generating energy. 
+Voluminous Energy adds various Tile Entities to the game for processing and generating energy. 
 
 # Primitive Blast Furnace
 The Primitive Blast Furnace is an early way to obtain more efficient fuels than Coal. The purpose of the Primitive Blast Furnace is to convert Coal into Coal Coke, which can be used in the Primitive Stirling Generator or the Stirling Generator as fuel with a longer burn time.
@@ -88,3 +88,18 @@ The Gas Furnace is a furnace that runs off of combustible fluids. The fluids tha
 The Electric Furnace is a furnace that runs off of FE energy. Although technically meant to be obtained later in the game than the Gas Furnace, it is technically less efficient than the Gas Furnace when comparing burning a liquid fuel in the Combustion Generator to generate FE vs burning the liquid fuel in the Gas Furnace. However, the Electric Furnace still has advantages. It doesn't require any complex piping (via 3rd party mods), and can run off of any energy source (not limited to liquid fuels), and can be hooked up to your main energy grid which may be considered simpler than having a separate fluid delivery network.
 
 Otherwise, compared to the Gas Furnace, the Electric Furnace is not faster and can process the same furnace and blasting recipes that the Gas Furnace can process.
+
+# Centrifugal Separator
+The Centrifugal Separator is a machine that uses centrifugal forces to separate composite materials. It works similarly to the Centrifugal Agitator, but instead of fluids for items, particularly dusts. It can take in 1 item along with a bucket (if required by the recipe) and can output up to four items.
+
+The Centrifugal Separator was added in the 0.2 update.
+
+# Implosion Compressor 
+The Implosion Compressor is a machine that uses implosion forces to compress items, usually dusts, back into their original form. The Implosion Compressor uses gunpowder as a way to cause an explosion in which the explosive force is directed inwards in the implosion chamber to compress the inputted item.
+
+The Implosion Compressor was added in the 0.2 update.
+
+# Blast Furnace
+The Blast Furnace is an industrialized and upscaled version of the primitive blast furnace. However, this time, the blast furnace is capable of maintaining high temperatures thanks to the fluid chamber intended for hot fluids (such as lava). The Blast Furnace can be primarily used for alloying metals that require significant heat.
+
+The Blast Furnace was added in the 0.2 update. In 0.2, all of the recipes for the blast furnace use the same temperature, as only one fluid heat source, Lava, is available in the game. 
