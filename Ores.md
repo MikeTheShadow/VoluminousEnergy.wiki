@@ -1,6 +1,23 @@
 Voluminous Energy adds a few ores into the game. Most of these ores have important uses that are necessary as you progress through Voluminous Energy.
 
 # Overview
+## 1.17.1
+In 1.17, for preparation for 1.18, the ore generation system in Minecraft has been overhauled along with the management of tool tiers.
+
+Feature generation is now generated uniformly (triangularly is supported in 1.18) between a top vertical anchor (maximum y-value), and a bottom anchor (minimum y-value) and will generate between these anchored y-values. 
+
+"Harvest levels" no longer exist. Changing them in the config file (if it's still present in the version you're using) is futile, as only when loading Voluminous Energy in an IDE and running the DataGen task will consider these values (which will require you to create a new jar file). 0.2 versions for 1.17 and 1.18 may still have these entries in the Config file and should be ignored if you're not compiling a new jar file. If you're looking to modify the "Harvest Level" in 1.17+ Since these are tags, you'll need to use a mod that can edit tags or (I think, this is speculation) use a data pack and set the replace value to true for each material tag listed in the table below, but you'll need to retag every block in the game that uses these tags when creating your JSON or else those blocks may end up untagged when using your datapack. 
+
+Here is the updated table using the attributes present in 1.17.1:
+| Ore       | Weight<br>/Count | Bottom Anchor | Top Anchor | Size | Tool Tag                          | Material Tag                                 | Biome Attributes                  | Spawns in      |
+|-----------|--------|---------------|------------|------|-----------------------------------|----------------------------------------------|-----------------------------------|----------------|
+| Saltpeter | 4      | 55            | 256        | 33   | minecraft:blocks/mineable/shovel  | forge:blocks/needs_wood_tool                 | Desert, Badlands, Eroded Badlands | Sand, Red Sand |
+| Bauxite   | 16     | 10            | 60         | 8    | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_stone_tool            | Not Nether or End                 | Stone          |
+| Cinnabar  | 9      | 1             | 256        | 6    | minecraft:block/mineable/pickaxes | minecraft:blocks/needs_iron_tool             | Not Nether or End                 | Stone          |
+| Rutile    | 3      | 1             | 16         | 4    | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_diamond_tool          | Not Nether or End                 | Stone          |
+| Galena    | 3      | 12            | 32         | 6    | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | Not Nether or End                 | Stone          |
+| Eighzo    | 1      | 1             | 36         | 4    | minecraft:blocks/mineable/pickaxe | voluminousenergy:blocks/needs_nighalite_tool | End                               | End Stone      |
+## 1.16.5 and earlier
 | Ore       | Weight | Bottom Offset | Height Offset | Maximum Height | Cluster Size | Harvest Level | Light Level | Tool    | Biome attributes | Spawns in |
 |-----------|:-------|:--------------|:--------------|:---------------|:-------------|:--------------|:------------|:--------|:----------|:---|
 | Saltpeter | 4      | 55            | 0             | 256            | 33           | 1             | 0           | Shovel  | Desert, Badlands, Eroded Badlands | Sand, Red Sand |
