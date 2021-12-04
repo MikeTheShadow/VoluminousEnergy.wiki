@@ -1,4 +1,4 @@
-Voluminous Energy adds various Tile Entities to the game for processing and generating energy. 
+Voluminous Energy adds various Machines (also known as Tile Entities or Block Entities) to the game for processing and generating energy. 
 
 # Primitive Blast Furnace
 The Primitive Blast Furnace is an early way to obtain more efficient fuels than Coal. The purpose of the Primitive Blast Furnace is to convert Coal into Coal Coke, which can be used in the Primitive Stirling Generator or the Stirling Generator as fuel with a longer burn time.
@@ -21,7 +21,7 @@ The Crusher is an early machine that can be used for ore doubling or grinding do
 3x Flint + 2x Stone Gears + 1x Iron Gear + 2x Iron Ingot + 1x Iron Block = 1x Crusher
 
 # Electrolyzer
-The Electrolyzer is an important machine that breaks down raw resources (typically chief ores and chief compounds) into its elemental components using energy. This is useful for the production of Aluminum and Titanium, as there is no way in Voluminous Energy to obtain these two resources directly without an Electrolyzer. 
+The Electrolyzer is an important machine that breaks down raw resources (typically chief ores and chief compounds) into their elemental components using energy (modelled after how Electrolyzers in real-life use electricity to separate atoms in molecules using a process called electrolysis). This is useful for the production of Aluminum and Titanium, as there is no way in Voluminous Energy to obtain these two resources directly without an Electrolyzer. 
 
 ## Crafting
 ![Electrolyzer Recipe](https://i.imgur.com/uSUpnD5.png)<br>
@@ -34,7 +34,7 @@ The Compressor is used to compress ingots into plates.
 ![Compressor Recipe](https://i.imgur.com/gF01v0m.png)<br>
 
 # Centrifugal Agitator
-The Centrifugal Agitator uses centrifugal forces to "unmix" a fluid. This takes in one fluid and outputs two fluids. For example, Compressed Air in the Centrifugal Agitator will be split into Oxygen and Nitrogen.
+The Centrifugal Agitator uses centrifugal forces to agitate a solution made of two fluids. The centrifugal forces applied in the agitation processes results in the "unmixing" of the two heterogeneous fluids in the solution. This machine takes in one fluid and outputs two fluids. For example, Compressed Air in the Centrifugal Agitator will be split into Oxygen and Nitrogen (since air is a solution consisting of Oxygen and Nitrogen).
 
 ## Crafting
 ![Centrifugal Agitator Recipe](https://i.imgur.com/fyxMAvk.png)<br>
@@ -42,7 +42,7 @@ The Centrifugal Agitator uses centrifugal forces to "unmix" a fluid. This takes 
 3x Aluminum Ingots + 2x Aluminum Gears + 1x Carbon Gear + 2x Microchip + 1x Carbon Shielded Aluminum Machine Frame = 1x Centrifugal Agitator
 
 # Stirling Generator
-The Stirling Generator is a non-primitive energy source using solid fuels. The Stirling Generator has circuitry to prevent the over-burning of fuel, and is more efficient than the Primitive Stirling Generator, generating 128 FE/t by default, with different solids having different burn times.
+The Stirling Generator is a non-primitive energy source using solid fuels. The Stirling Generator has circuitry to prevent the over-burning of fuel, and is more efficient than the Primitive Stirling Generator, generating 128 FE/t by default, with different solid fuels resulting in different burn times.
 
 ## Crafting
 ![Stirling Generator Recipe](https://i.imgur.com/e5BeU8C.png)<br>
