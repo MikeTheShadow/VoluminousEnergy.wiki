@@ -1,7 +1,7 @@
 Voluminous Energy adds a few ores into the game. Most of these ores have important uses that are necessary as you progress through Voluminous Energy.
 
 # Overview
-## 1.17.1
+## 1.17.1 and 1.18-0.2
 In 1.17, for preparation for 1.18, the ore generation system in Minecraft has been overhauled along with the management of tool tiers.
 
 Feature generation is now generated uniformly (triangularly is supported in 1.18) between a top vertical anchor (maximum y-value), and a bottom anchor (minimum y-value) and will generate between these anchored y-values. 
