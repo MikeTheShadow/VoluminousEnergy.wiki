@@ -1,12 +1,24 @@
 Voluminous Energy adds a few ores into the game. Most of these ores have important uses that are necessary as you progress through Voluminous Energy.
 
 # Overview
-## 1.18.1-0.3 (preliminary)
+## 1.18.2-0.3 (preliminary)
+This version is almost identical to how it was in the Betas for 1.18.1, with the exception that sand tags have been updated to respect how they work in Forge. As in, Colourless Sand and Red Sand are considered a subset of sand.
+
+| Ore       | Weight<br>/Count | Bottom Anchor | Top Anchor | Size | Discard | Tool Tag                          | Material Tag                                 | Biome Attributes                             | Ore Bearing Ground                                                             |
+|-----------|------------------|---------------|------------|------|---------|-----------------------------------|----------------------------------------------|----------------------------------------------|--------------------------------------------------------------------------------|
+| Saltpeter | 4                | 55            | 320        | 33   | 0       | minecraft:blocks/mineable/shovel  | forge:blocks/needs_wood_tool                 | BiomeCategory.DESERT <br> BiomeCategory.MESA | forge:ore_bearing_ground/colorless_sand <br> forge:ore_bearing_ground/red_sand |
+| Bauxite   | 16               | 10            | 60         | 8    | 0       | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_stone_tool            | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Cinnabar  | 9                | 1             | 320        | 6    | 0       | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Galena    | 3                | -48           | 12         | 6    | 0       | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Rutile    | 3                | -64           | -32        | 4    | 0.75    | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_diamond_tool          | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Eighzo    | 1                | 1             | 36         | 4    | 1       | minecraft:blocks/mineable/pickaxe | voluminousenergy:blocks/needs_nighalite_tool | BiomeCategory.THEEND                         | forge:ore_bearing_ground/end_stone                                             |
+
+## 1.18.1-0.3 Betas
 Starting with 1.18.1-0.3, newer 1.18(.1) features and tags added in Forge 39.0.18 are now used in ore generation of Voluminous Energy ores.
 This includes the usage of the new Discard mechanic, which discards (regular) ore blobs that are exposed to air (instead of completely surrounded by stone), and uses tags for ore-bearing grounds for better interoperability. 
 | Ore       | Weight<br>/Count | Bottom Anchor | Top Anchor | Size | Discard | Tool Tag                          | Material Tag                                 | Biome Attributes                             | Ore Bearing Ground                                                             |
 |-----------|------------------|---------------|------------|------|---------|-----------------------------------|----------------------------------------------|----------------------------------------------|--------------------------------------------------------------------------------|
-| Saltpeter | 4                | 55            | 320        | 33   | 0       | minecraft:blocks/mineable/shovel  | forge:blocks/needs_wood_tool                 | BiomeCategory.DESERT <br> BiomeCategory.MESA | forge:ore_bearing_ground/colorless_sand <br> forge:ore_bearing_ground/red_sand |
+| Saltpeter | 4                | 55            | 320        | 33   | 0       | minecraft:blocks/mineable/shovel  | forge:blocks/needs_wood_tool                 | BiomeCategory.DESERT <br> BiomeCategory.MESA | forge:ore_bearing_ground/sand/colorless_sand <br> forge:ore_bearing_ground/sand/red_sand |
 | Bauxite   | 16               | 10            | 60         | 8    | 0       | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_stone_tool            | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
 | Cinnabar  | 9                | 1             | 320        | 6    | 0       | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
 | Galena    | 3                | -48           | 12         | 6    | 0       | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | Not Nether or End                            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
