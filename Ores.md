@@ -1,7 +1,9 @@
 Voluminous Energy adds a few ores into the game. Most of these ores have important uses that are necessary as you progress through Voluminous Energy.
 
+Voluminous Energy adds two types of features that place ores in the game: Ore Blobs and Deposits. Ore Blobs are conceptually the same as the blobs present in Vanilla, these are often incorrectly referred to as "veins" (veins are actually long ore trails usually featuring a few raw blocks) and consist of a small clustering of ore blocks, usually in stone or deepslate. Deposits are larger "deposits" of ore that contain the normal material ore on the edges/outer shell of the deposit, with the majority of the deposit consisting of a raw block version of the material. Deposits exist for Copper, Iron, Gold, Bauxite, Cinnabar, Galena, Rutile, and Eighzo.
+
 # Overview
-## 1.18.2-0.3 (preliminary)
+## 1.18.2-0.3
 This version is almost identical to how it was in the Betas for 1.18.1, with the exception that sand tags have been updated to respect how they work in Forge. As in, Colourless Sand and Red Sand are considered a subset of sand.
 
 | Ore       | Weight<br>/Count | Bottom Anchor | Top Anchor | Size | Discard | Tool Tag                          | Material Tag                                 | Biome Attributes                             | Ore Bearing Ground                                                             |
