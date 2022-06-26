@@ -3,6 +3,44 @@ Voluminous Energy adds a few ores into the game. Most of these ores have importa
 Voluminous Energy adds two types of features that place ores in the game: Ore Blobs and Deposits. Ore Blobs are conceptually the same as the blobs present in Vanilla, these are often incorrectly referred to as "veins" (veins are actually long ore trails usually featuring a few raw blocks) and consist of a small clustering of ore blocks, usually in stone or deepslate. Deposits are larger "deposits" of ore that contain the normal material ore on the edges/outer shell of the deposit, with the majority of the deposit consisting of a raw block version of the material. Deposits exist for Copper, Iron, Gold, Bauxite, Cinnabar, Galena, Rutile, and Eighzo.
 
 # Overview
+
+# Properties of the ore blocks
+These oreblock properties should be consistent from 1.17.1 through 1.19:
+
+| Ore       | Tool Tag                          | Material Tag                                 | Ore Bearing Ground                                                             |
+|-----------|-----------------------------------|----------------------------------------------|--------------------------------------------------------------------------------|
+| Saltpeter | minecraft:blocks/mineable/shovel  | forge:blocks/needs_wood_tool                 | forge:ore_bearing_ground/colorless_sand <br> forge:ore_bearing_ground/red_sand |
+| Bauxite   | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_stone_tool            | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Cinnabar  | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Galena    | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_iron_tool             | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Rutile    | minecraft:blocks/mineable/pickaxe | minecraft:blocks/needs_diamond_tool          | minecraft:stone_ore_replaceables <br> minecraft:deepslate_ore_replaceables     |
+| Eighzo    | minecraft:blocks/mineable/pickaxe | voluminousenergy:blocks/needs_nighalite_tool | forge:ore_bearing_ground/end_stone                                             |
+
+# Ore blob placements
+
+## 1.19-0.3
+In 1.19, due to the complete replacement of the `BiomeLoadingEvent` with Biome Modifiers, ore generation has been reworked. There are also balancing changes compared to 1.18.2. For example, in 1.19-0.3 versions, Bauxite is typically more common than Cinnabar.
+
+[Up-to-date world generation entries can be found here for 1.19 for all features.](https://github.com/MikeTheShadow/VoluminousEnergy/tree/1.19-exp/src/main/resources/data/voluminousenergy/forge/biome_modifier)
+
+| JSON entry                  | Whitelisted Biome tag           | Blacklisted Biome tag             | Triangular placement | Count | Bottom Anchor | Top Anchor | Rarity |
+|-----------------------------|---------------------------------|-----------------------------------|----------------------|-------|---------------|------------|--------|
+| bauxite_ore_beach           | `forge:is_beach`                | none                              | true                 | 8     | 62            | 92         | 0      |
+| bauxite_ore_mountain_high   | `forge:is_mountain`             | `forge:is_snowy`                  | true                 | 9     | 208           | 256        | 0      |
+| bauxite_ore_mountain_medium | `forge:is_mountain`             | `forge:is_snowy`                  | true                 | 6     | 144           | 196        | 0      |
+| bauxite_ore_mountain_low    | `forge:is_mountain`             | `forge:is_snowy`                  | true                 | 10    | 96            | 140        | 0      |
+| bauxite_ore_overworld       | `forge:is_overworld`            | none                              | false                | 10    | 10            | 60         | 0      |
+| cinnabar_ore_beach          | `forge:is_beach`                | none                              | true                 | 2     | 62            | 92         | 1      |
+| cinnabar_ore_mountains      | `forge:is_mountain`             | none                              | true                 | 7     | 102           | 292        | 0      |
+| cinnabar_ore_overworld      | `forge:is_overworld`            | none                              | false                | 9     | -64           | 320        | 0      |
+| eighzo_ore_end              | `forge:is_end`                  | none                              | false                | 3     | 10            | 36         | 0      |
+| galena_ore_overworld        | `forge:is_overworld`            | none                              | false                | 3     | -48           | 12         | 0      |
+| rutile_ore_overworld        | `forge:is_overworld`            | none                              | false                | 3     | -64           | -32        | 0      |
+| saltpeter_ore_badlands      | `minecraft:is_badlands`         | `forge:is_beach`,`forge:is_water` | true                 | 1     | 55            | 77         | 10     |
+| saltpeter_ore_hot_sandy     | `forge:is_hot`,`forge:is_sandy` | `forge:is_beach`,`forge:is_water` | false                | 4     | 55            | 320        | 0      |
+
+NOTE: The biome must be tagged with ALL whitelisted tags (comma separated) to be added to the biome. If the biome is tagged with AT LEAST ONE of the blacklisted tag, the ore blob will not generate in that biome.
+
 ## 1.18.2-0.3
 This version is almost identical to how it was in the Betas for 1.18.1, with the exception that sand tags have been updated to respect how they work in Forge. As in, Colourless Sand and Red Sand are considered a subset of sand.
 
