@@ -25,21 +25,23 @@ In 1.19, due to the complete replacement of the `BiomeLoadingEvent` with Biome M
 
 | JSON entry                  | Whitelisted Biome tag           | Blacklisted Biome tag             | Triangular placement | Count | Bottom Anchor | Top Anchor | Rarity |
 |-----------------------------|---------------------------------|-----------------------------------|----------------------|-------|---------------|------------|--------|
-| bauxite_ore_beach           | `forge:is_beach`                | none                              | true                 | 8     | 62            | 92         | 0      |
-| bauxite_ore_mountain_high   | `forge:is_mountain`             | `forge:is_snowy`                  | true                 | 9     | 208           | 256        | 0      |
-| bauxite_ore_mountain_medium | `forge:is_mountain`             | `forge:is_snowy`                  | true                 | 6     | 144           | 196        | 0      |
-| bauxite_ore_mountain_low    | `forge:is_mountain`             | `forge:is_snowy`                  | true                 | 10    | 96            | 140        | 0      |
-| bauxite_ore_overworld       | `forge:is_overworld`            | none                              | false                | 10    | 10            | 60         | 0      |
-| cinnabar_ore_beach          | `forge:is_beach`                | none                              | true                 | 2     | 62            | 92         | 1      |
-| cinnabar_ore_mountains      | `forge:is_mountain`             | none                              | true                 | 7     | 102           | 292        | 0      |
-| cinnabar_ore_overworld      | `forge:is_overworld`            | none                              | false                | 9     | -64           | 320        | 0      |
-| eighzo_ore_end              | `forge:is_end`                  | none                              | false                | 3     | 10            | 36         | 0      |
-| galena_ore_overworld        | `forge:is_overworld`            | none                              | false                | 3     | -48           | 12         | 0      |
-| rutile_ore_overworld        | `forge:is_overworld`            | none                              | false                | 3     | -64           | -32        | 0      |
-| saltpeter_ore_badlands      | `minecraft:is_badlands`         | `forge:is_beach`,`forge:is_water` | true                 | 1     | 55            | 77         | 10     |
-| saltpeter_ore_hot_sandy     | `forge:is_hot`,`forge:is_sandy` | `forge:is_beach`,`forge:is_water` | false                | 4     | 55            | 320        | 0      |
+| bauxite_ore_beach           | `minecraft:is_beach`                | none                              | true                 | 8     | 62            | 92         | 0      |
+| bauxite_ore_mountain_high   | `minecraft:is_mountain`             | `forge:is_snowy`                  | true                 | 9     | 208           | 256        | 0      |
+| bauxite_ore_mountain_medium | `minecraft:is_mountain`             | `forge:is_snowy`                  | true                 | 6     | 144           | 196        | 0      |
+| bauxite_ore_mountain_low    | `minecraft:is_mountain`             | `forge:is_snowy`                  | true                 | 10    | 96            | 140        | 0      |
+| bauxite_ore_overworld       | `minecraft:is_overworld`            | none                              | false                | 10    | 10            | 60         | 0      |
+| cinnabar_ore_beach          | `minecraft:is_beach`                | none                              | true                 | 2     | 62            | 92         | 1      |
+| cinnabar_ore_mountains      | `minecraft:is_mountain`             | none                              | true                 | 7     | 102           | 292        | 0      |
+| cinnabar_ore_overworld      | `minecraft:is_overworld`            | none                              | false                | 9     | -64           | 320        | 0      |
+| eighzo_ore_end              | `minecraft:is_end`                  | none                              | false                | 3     | 10            | 36         | 0      |
+| galena_ore_overworld        | `minecraft:is_overworld`            | none                              | false                | 3     | -48           | 12         | 0      |
+| rutile_ore_overworld        | `minecraft:is_overworld`            | none                              | false                | 3     | -64           | -32        | 0      |
+| saltpeter_ore_badlands      | `minecraft:is_badlands`         | `minecraft:is_beach`,`forge:is_water` | true                 | 1     | 55            | 77         | 10     |
+| saltpeter_ore_hot_sandy     | `forge:is_hot`,`forge:is_sandy` | `minecraft:is_beach`,`forge:is_water` | false                | 4     | 55            | 320        | 0      |
 
 NOTE: The biome must be tagged with ALL whitelisted tags (comma separated) to be added to the biome. If the biome is tagged with AT LEAST ONE of the blacklisted tag, the ore blob will not generate in that biome.
+
+NOTE: Before v1.19-0.3.1.0 Forge namespaces (`forge:`) were used for tags: `is_overworld`, `is_beach`, `is_mountain`, and `is_end`. These tags were switched to use `minecraft:` after Forge 41.0.80 removed these tags (See Forge PR #8711).
 
 ## 1.18.2-0.3
 This version is almost identical to how it was in the Betas for 1.18.1, with the exception that sand tags have been updated to respect how they work in Forge. As in, Colourless Sand and Red Sand are considered a subset of sand.
